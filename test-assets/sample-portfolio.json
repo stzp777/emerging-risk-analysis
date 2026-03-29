@@ -1,0 +1,28 @@
+{
+  "portfolio_id": "TEST-001",
+  "portfolio_name": "Balanced Institutional Fund",
+  "total_aum_usd_mn": 2500,
+  "as_of_date": "2026-03-01",
+  "allocations": [
+    {"asset_class":"equity",
+     "gics_sub_industry":"Oil & Gas Exploration & Production",
+     "weight_pct":4.2,"aum_usd_mn":105},
+    {"asset_class":"equity",
+     "gics_sub_industry":"Fertilizers & Agricultural Chemicals",
+     "weight_pct":1.1,"aum_usd_mn":27.5},
+    {"asset_class":"equity",
+     "gics_sub_industry":"Airlines","weight_pct":0.8,"aum_usd_mn":20},
+    {"asset_class":"equity",
+     "gics_sub_industry":"Food Distributors",
+     "weight_pct":2.3,"aum_usd_mn":57.5},
+    {"asset_class":"fixed_income","sub_type":"EM_sovereign",
+     "region":"Middle East","weight_pct":1.5,"aum_usd_mn":37.5},
+    {"asset_class":"fixed_income","sub_type":"IG_corporate",
+     "gics_sector":"Energy","weight_pct":3.1,"aum_usd_mn":77.5},
+    {"asset_class":"commodity","sub_type":"crude_oil",
+     "weight_pct":2.0,"aum_usd_mn":50},
+    {"asset_class":"equity",
+     "gics_sub_industry":"Electric Utilities",
+     "weight_pct":2.5,"aum_usd_mn":62.5}
+  ]
+}
